@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root {
+       --color-begie: #47c3ef;
+       --color-pink: #F8BED7;
+       --color-thanos: #C092AD;
+    }
+      
+        body {
+            font-family: monospace;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family:cursive;
+            color: purple;
+            font-size: medium;
+            text-decoration: underline dotted;
+        }
+        ul, ol {
+            padding-left: 28px;
+        }
+        ul{
+            list-style-type: armenian;
+        }
+        ol li::first-letter {
+            text-transform: lowercase;
+            font-size:medium;
+            font-weight: bolder;
+            color: var(--color-pink)
+        }

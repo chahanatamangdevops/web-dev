@@ -1,16 +1,168 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <body>
-    <h1> first heading</h1>
-    <h2> second heading</h2>
-    <h3> third heading</h3>
-    <h4> fourth heading</h4>
-    <h5> fifth heading</h5>
-    <h6> sixth heading</h6>
- </body>
- </html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Document</title>
+
+  <style>
+    :root {
+       --color-begie: #FBEBDA;
+       --color-pink: #F8BED7;
+       --color-thanos: #C092AD;
+    }
+    /* Styling for body */
+    body {
+      font-family: 'Franklin Gothic Medium',
+        'Arial Narrow', Arial, sans-serif;
+        background-color: var(--color-begie);
+    }
+
+    /* Styling multiple headings */
+    h2,
+    h3 {
+      font-family: 'Franklin Gothic Medium',
+        'Arial Narrow', Arial, sans-serif;
+      color: blueviolet;
+      font-size: medium;
+      text-decoration: underline dotted;
+    }
+
+    /* Styling paragraphs using IDs */
+    #para1 {
+      color: red;
+    }
+
+    #para2 {
+      color: blue;
+    }
+
+    #para3 {
+      color: green;
+    }
+
+    #para4 {
+      color: orange;
+    }
+
+    #para5 {
+      color: purple;
+    }
+
+    .text-bold {
+      font-weight: bold;
+    }
+
+    .italic {
+      font-style: italic;
+    }
+
+    .card {
+      border: 1px solid red;
+      border-radius: 4px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .card-name,
+    .card-category {
+      font-weight: bold;
+    }
+
+    .card-animal .card-name {
+      color: aqua;
+    }
+    .card-bird .card-name{
+      color: chartreuse;
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav>
+   <a href="./about-me.html" title="About Me">About Me</a>
+  </nav>
+  <!-- Headings -->
+  <h1 style="color: rgb(232, 190, 139);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 50px;">
+    First heading
+  </h1>
+
+  <h2>Second heading</h2>
+  <h3>Third heading</h3>
+  <h4>Fourth heading</h4>
+  <h5>Fifth heading</h5>
+  <h6>Sixth heading</h6>
+
+  <!-- Paragraph with inline CSS -->
+  <p style="color: rgb(251, 38, 251);">
+    This is &nbsp; web dev class
+  </p>
+
+  <!-- Paragraphs using IDs -->
+  <p id="para1">This is my first paragraph.</p>
+  <p id="para2">This is my second paragraph.</p>
+  <p id="para3">This is my third paragraph.</p>
+  <p id="para4">This is my fourth paragraph.</p>
+  <p id="para5">This is my fifth paragraph.</p>
+
+  <p id="para2" class="text-bold italic">Rabbit</p>
+
+  <div class="card card-animal">
+    <div class="content">
+      <p class="card-name">puppy</p>
+      <p clas="card-category">animal</p>
+    </div>
+  </div>
+
+  <div class="card card-bird">
+    <div class="content">
+      <p class="card-name">peacock</p>
+      <p clas="card-category">bird</p>
+    </div>
+  </div>
+
+
+  <!-- Links -->
+  <a href="https://www.google.com/">Google</a>
+  <br>
+
+  <a href="https://www.google.com/" target="_blank">
+    Google (New Tab)
+  </a>
+  <br>
+
+  <!-- Images -->
+  <img src="./images/image1.webp" alt="Image 1">
+  <br>
+
+  <img src="./images/image1.webp" height="100" width="100" alt="Image 1">
+  <br>
+
+  <img src="./images/image2.jpg" height="100" width="100" alt="Image 2">
+  <br>
+
+  <img src="./images/image3.jpg" height="100" width="100" alt="Image 3">
+  <br>
+
+  <img src="./images/image3.jpg" height="200" width="100" alt="Image 3">
+  <br>
+
+  <img src="./images/image4.jpg" height="100" width="100" alt="Image 4" loading="lazy">
+  <br>
+
+  <img src="./images/image5.jpg" height="100" width="100" alt="Image 5">
+  <br>
+
+  <!-- Object fit examples -->
+  <img src="./images/image3.jpg" height="200" width="100" style="object-fit: cover;" alt="Image with cover">
+
+  <img src="./images/image3.jpg" height="200" width="100" style="object-fit: contain;" alt="Image with contain">
+
+</body>
+
+</html>

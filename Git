@@ -1,0 +1,96 @@
+git status
+git add filename
+or
+git add . (for more files)
+git commit -m "commit message"
+git push origin branchName
+git checkout -b branchName()
+git add css/style.css
+git checkout main(for existing branch)
+
+
+Note day 2:
+Relative path: relative paths point to files based on the CSS file's own location, while absolute paths 
+use a complete web address or start directly from the website's root folder. 
+Absolute path:An absolute path points to a fixed location regardless of where your CSS file is stored. 
+double dot(..) back
+single dot(.) back
+
+
+
+HTML
+<html>
+<head> : (mind/ brain) link css, meta tab
+</head>
+<body>
+</body>
+</html>
+
+
+Self closing
+eg: <br>
+
+atributes
+<a href="https://www.google.com/"> Google </a> (hyperlink)
+<a href="https://www.google.com/" target="_blank"> Google </a> (hyperlink)
+
+extra space: &nbsp;
+for image:
+<img src="./images/image1.webp" alt="">
+Image control:
+Height 
+width
+<img src="./images/image1.webp" height="100" width= "100" alt="">
+
+inline:
+<img src="./images/image1.webp" height="100" width= "100" style="object-fit: cover;" alt="">
+<img src="./images/image1.webp" height="100" width= "100" style="object-fit: contain;" alt="">
+contain: logos
+cover:
+ object-fit=css properties
+ cover;=values
+
+internal:
+external:
+inline styling: style vanne attribute use garera teii line ma style garxam vane...
+style tag (<style> </style>)
+
+id: same id one time use
+eg: id="para1" single use but you can modify eg: id= "para2"
+we can use # as id eg  id="para1">
+class:
+
+css variable creation
+:root{
+    --red:
+    --blue:
+    --green:
+}
+<ul></ul>: unordered list
+<li></li>:
+<ol></ol>: ordered list
+
+px:
+rem: to maintain consistency in website
+16px=1rem
+32px=2rem
+(The 62.5% root trick. Converting pixels to rem requires dividing by 16 (e.g., 24px = 1.5rem). To make 
+mental math easier, some developers set html { font-size: 62.5%; }, which turns the default 16px into 10px 
+(1.6rem = 16px) while still preserving user accessibility scaling.)
+em:
+
+
+
+
+Box model :(Top, Right, Button, Left)
+Margin : Space after the last border
+padding: space between content and border
+if we give 2 value like: 30px(top, Button) and 40px(righi, left)
+
+Favicon generator: to generate different size of icons 
+
+For Table
+tr: table row
+th: table head
+td: table data
+colspan: merging 2 column
