@@ -36,3 +36,10 @@
             font-weight: bolder;
             color: var(--color-pink)
         }
+        video{
+            height: 100;
+            width: 100;
+        }
+        svg{
+            fill: darkblue;
+        }

@@ -94,3 +94,6 @@ tr: table row
 th: table head
 td: table data
 colspan: merging 2 column
+
+
+for audio: <audio src=""></audio>
