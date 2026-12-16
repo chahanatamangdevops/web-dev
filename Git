@@ -97,3 +97,18 @@ colspan: merging 2 column
 
 
 for audio: <audio src=""></audio>
+
+display:flex (child will appear side by side)
+example:
+parent : flex container
+child : 
+
+flex direction by defult row:
+
+flex-grow will goes in item
+
+
+Assignment:
+<Header></Header>
+image gallary
+<footer></footer>
