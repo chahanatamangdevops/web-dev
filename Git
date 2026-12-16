@@ -104,3 +104,11 @@ parent : flex container
 child : 
 
 flex direction by defult row:
+
+flex-grow will goes in item
+
+
+Assignment:
+<Header></Header>
+image gallary
+<footer></footer>
