@@ -43,3 +43,44 @@
         svg{
             fill: darkblue;
         }
+        .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    padding: 15px 30px;
+    background-color: #252545;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    color: #252545;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: yellow;
+    background-color: #45456b;
+    border-radius: 5px;
+}
